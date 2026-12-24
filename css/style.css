@@ -507,7 +507,8 @@ p, dd, li, .features__tab-text { text-wrap: pretty; }
   }
   .hero__bg img { object-position: 50% 50%; }
   .hero__inner { width: 100%; }
-  .hero__content { width: min(519px, 37vw); text-align: left; }
+  /* 見出しの「、」が右の画像に隠れないよう、テキストを前面に置く */
+  .hero__content { position: relative; z-index: 1; width: min(519px, 37vw); text-align: left; }
   .hero__badge { padding: 6px 16px; }
   .hero__badge img { display: block; }
   .hero__title {
