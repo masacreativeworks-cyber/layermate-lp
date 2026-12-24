@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layermate｜Figma内で完結するAIデザインアシスタント</title>
+  <meta name="description" content="Layermateは、Figma内で完結するAIデザインアシスタントです。チャットで伝えるだけで、UIの初稿をFigmaのキャンバスに直接生成。生成されたレイヤーをそのまま編集して、自分の手で仕上げられます。無料・カード登録不要・1日5メッセージまで。※学習課題として制作したデモLPです（公式サイトではありません）。">
+  <meta name="theme-color" content="#6a4de8">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="canonical" href="https://masacreativeworks-cyber.github.io/layermate-lp/">
+
+  <!-- OGP / X card -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://masacreativeworks-cyber.github.io/layermate-lp/">
+  <meta property="og:site_name" content="Layermate">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="Layermate｜Figma内で完結するAIデザインアシスタント">
+  <meta property="og:description" content="チャットで伝えるだけで、UIの初稿をFigmaのキャンバスに直接生成。そのままレイヤーを編集して、自分の手で仕上げられます。※学習課題として制作したデモLPです（公式サイトではありません）。">
+  <meta property="og:image" content="https://masacreativeworks-cyber.github.io/layermate-lp/assets/images/layermate-ogp.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Layermate — AIとFigmaの往復を、終わりにしよう。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Layermate｜Figma内で完結するAIデザインアシスタント">
+  <meta name="twitter:description" content="チャットで伝えるだけで、UIの初稿をFigmaのキャンバスに直接生成。そのままレイヤーを編集して、自分の手で仕上げられます。※学習課題として制作したデモLPです。">
+  <meta name="twitter:image" content="https://masacreativeworks-cyber.github.io/layermate-lp/assets/images/layermate-ogp.jpg">
+  <meta name="twitter:image:alt" content="Layermate — AIとFigmaの往復を、終わりにしよう。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-visual.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="header__inner">
+      <a class="brand" href="#top" aria-label="Layermate トップへ">
+        <span class="brand__mark" aria-hidden="true"><img src="assets/icons/logo-mark.svg" alt="" width="16" height="16"></span>
+        <span class="brand__name">Layermate</span>
+      </a>
+      <div class="header__actions">
+        <nav class="header__nav" aria-label="メインナビゲーション">
+          <ul class="header__nav-list">
+            <li><a class="header__nav-link" href="#features">機能</a></li>
+            <li><a class="header__nav-link" href="#pricing">料金</a></li>
+            <li><a class="header__nav-link" href="#faq">よくある質問</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="btn btn--primary header__cta">Figmaで無料で試す</button>
+        <button type="button" class="menu-button" aria-label="メニューを開く" aria-expanded="false" aria-controls="sp-menu" data-menu-open>
+          <img src="assets/icons/menu.svg" alt="" width="14" height="12">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== SP Menu ===== -->
+  <div class="sp-menu" id="sp-menu" role="dialog" aria-modal="true" aria-label="メニュー" hidden>
+    <div class="sp-menu__backdrop" data-menu-close></div>
+    <div class="sp-menu__panel">
+      <div class="sp-menu__header">
+        <span class="brand">
+          <span class="brand__mark" aria-hidden="true"><img src="assets/icons/logo-mark.svg" alt="" width="16" height="16"></span>
+          <span class="brand__name">Layermate</span>
+        </span>
+        <button type="button" class="menu-button" aria-label="メニューを閉じる" data-menu-close>
+          <img src="assets/icons/close.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+      <div class="sp-menu__body">
+        <nav aria-label="メニュー内ナビゲーション">
+          <ul class="sp-menu__list">
+            <li><a class="sp-menu__link" href="#features" data-menu-link>機能<img src="assets/icons/chevron-right.svg" alt="" width="16" height="16"></a></li>
+            <li><a class="sp-menu__link" href="#pricing" data-menu-link>料金<img src="assets/icons/chevron-right.svg" alt="" width="16" height="16"></a></li>
+            <li><a class="sp-menu__link" href="#faq" data-menu-link>よくある質問<img src="assets/icons/chevron-right.svg" alt="" width="16" height="16"></a></li>
+          </ul>
+        </nav>
+        <button type="button" class="btn btn--primary btn--block sp-menu__cta">Figmaで無料で試す</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="assets/images/hero-bg-pc.png">
+          <img src="assets/images/hero-bg-sp.png" alt="" width="600" height="941">
+        </picture>
+      </div>
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__badge"><img src="assets/icons/sparkle.svg" alt="" width="16" height="16">Figma内で完結するAIデザインアシスタント</p>
+          <h1 class="hero__title" id="hero-title"><span class="hero__title-line">AIとFigmaの往復を、</span><span class="hero__title-line">終わりにしよう。</span></h1>
+          <p class="hero__lead"><span class="s">チャットで伝えるだけで、<wbr>UIの初稿を<wbr>Figmaのキャンバスに<wbr>直接生成。</span><span class="s">そのまま<wbr>レイヤーを<wbr>編集して、<wbr>自分の手で<wbr>仕上げられます。</span></p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary">Figmaで無料で試す</button>
+            <button type="button" class="btn btn--secondary" data-video-open aria-haspopup="dialog" aria-controls="video-modal"><img src="assets/icons/play.svg" alt="" width="16" height="16">30秒デモを見る</button>
+          </div>
+          <p class="hero__note">無料・カード登録不要・1日5メッセージまで</p>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__visual-fade">
+            <img src="assets/images/hero-visual.png" alt="チャットで「音楽プレーヤーを作って」と伝え、Figma上に音楽プレーヤーのUIとレイヤーが生成される様子" width="1440" height="810">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workflow ===== -->
+    <section class="section section--tint workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="workflow-title"><span class="nw">コピペの手間が、</span><span class="nw">なくなる。</span></h2>
+          <p class="section-lead"><span class="s">生成のたびに<wbr>ブラウザと<wbr>Figmaを<wbr>行き来して<wbr>いませんか？</span> <span class="s">Layermateなら、<wbr>指示も、<wbr>生成も、<wbr>調整も、<wbr>同じキャンバスの<wbr>上で<wbr>進みます。</span></p>
+        </div>
+        <div class="workflow__rows">
+          <div class="workflow__row">
+            <h3 class="workflow__label">これまで</h3>
+            <ol class="workflow__steps">
+              <li class="workflow__step"><img src="assets/icons/browser.svg" alt="" width="20" height="20">ブラウザで生成</li>
+              <li class="workflow__step"><img src="assets/icons/layers.svg" alt="" width="20" height="20">Figmaへコピペ</li>
+              <li class="workflow__step"><img src="assets/icons/cursor.svg" alt="" width="20" height="20">崩れを直す</li>
+              <li class="workflow__step"><img src="assets/icons/browser.svg" alt="" width="20" height="20">またブラウザへ</li>
+            </ol>
+          </div>
+          <div class="workflow__row workflow__row--highlight">
+            <h3 class="workflow__label">Layermate</h3>
+            <ol class="workflow__steps">
+              <li class="workflow__step"><img src="assets/icons/chat-primary.svg" alt="" width="20" height="20">Figmaで話しかける</li>
+              <li class="workflow__step"><img src="assets/icons/cursor-primary.svg" alt="" width="20" height="20">そのまま編集する</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Comparison ===== -->
+    <section class="section comparison" aria-labelledby="comparison-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="comparison-title"><span class="nw">いつものFigmaが、</span><br><span class="nw">そのままAIの作業場に。</span></h2>
+          <p class="section-lead"><span class="nw">いつものFigmaで使えるから、</span><span class="nw">作業の流れが途切れません。</span></p>
+        </div>
+
+        <!-- PC / Tablet: table -->
+        <div class="comparison__table-wrap">
+          <table class="comparison__table">
+            <caption class="visually-hidden">LayermateとWeb系AIツールの比較</caption>
+            <thead>
+              <tr>
+                <th scope="col">項目</th>
+                <th scope="col" class="is-highlight">Layermate</th>
+                <th scope="col">Web系AIツール</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">作業場所</th><td class="is-highlight">Figmaの中</td><td>主にブラウザ</td></tr>
+              <tr><th scope="row">生成されるもの</th><td class="is-highlight">編集できるFigmaレイヤー</td><td>主にコード</td></tr>
+              <tr><th scope="row">既存デザインの参照</th><td class="is-highlight">レイヤーを選ぶだけ</td><td>ツールによる</td></tr>
+              <tr><th scope="row">生成後の調整</th><td class="is-highlight">そのままFigmaで</td><td>Figmaへの移行が必要な場合も</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- SP: cards -->
+        <ul class="comparison__cards">
+          <li class="card comparison__card">
+            <h3 class="comparison__card-title">作業場所</h3>
+            <dl class="comparison__dl">
+              <div class="comparison__item comparison__item--highlight"><dt>Layermate</dt><dd>Figmaの中</dd></div>
+              <div class="comparison__item"><dt>Web系AIツール</dt><dd>主にブラウザ</dd></div>
+            </dl>
+          </li>
+          <li class="card comparison__card">
+            <h3 class="comparison__card-title">生成されるもの</h3>
+            <dl class="comparison__dl">
+              <div class="comparison__item comparison__item--highlight"><dt>Layermate</dt><dd>編集できるFigmaレイヤー</dd></div>
+              <div class="comparison__item"><dt>Web系AIツール</dt><dd>主にコード</dd></div>
+            </dl>
+          </li>
+          <li class="card comparison__card">
+            <h3 class="comparison__card-title">既存デザインの参照</h3>
+            <dl class="comparison__dl">
+              <div class="comparison__item comparison__item--highlight"><dt>Layermate</dt><dd>レイヤーを選ぶだけ</dd></div>
+              <div class="comparison__item"><dt>Web系AIツール</dt><dd>ツールによる</dd></div>
+            </dl>
+          </li>
+          <li class="card comparison__card">
+            <h3 class="comparison__card-title">生成後の調整</h3>
+            <dl class="comparison__dl">
+              <div class="comparison__item comparison__item--highlight"><dt>Layermate</dt><dd>そのままFigmaで</dd></div>
+              <div class="comparison__item"><dt>Web系AIツール</dt><dd>Figmaへの移行が必要な場合も</dd></div>
+            </dl>
+          </li>
+        </ul>
+
+        <div class="section-actions comparison__actions">
+          <button type="button" class="btn btn--primary">Figmaで無料で試す</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Use cases ===== -->
+    <section class="section section--tint section--bordered usecases" aria-labelledby="usecases-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="usecases-title"><span class="nw">あなたの仕事は、</span><span class="nw">こう変わる。</span></h2>
+        </div>
+        <ul class="usecases__list">
+          <li class="card usecases__card">
+            <h3 class="card-title">UIデザイナー</h3>
+            <p class="card-text"><span class="s">初稿づくりは<wbr>AIに。</span><span class="s">あなたは細部の<wbr>調整と<wbr>体験設計に<wbr>集中できます。</span></p>
+          </li>
+          <li class="card usecases__card">
+            <h3 class="card-title"><span class="nw">プロダクト</span><span class="nw">マネージャー</span></h3>
+            <p class="card-text">デザイナーに<wbr>依頼する<wbr>前に、<wbr>自分で<wbr>モックアップを<wbr>つくり、<wbr>イメージを<wbr>共有できます。</p>
+          </li>
+          <li class="card usecases__card">
+            <h3 class="card-title"><span class="nw">フロントエンド</span><span class="nw">エンジニア</span></h3>
+            <p class="card-text">実装前の<wbr>画面案を<wbr>Figmaで形にして、<wbr>チームと早めに<wbr>認識を<wbr>合わせられます。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section class="section section--bordered pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="pricing-title">まずは$0から。</h2>
+          <p class="section-lead"><span class="s">カード登録は<wbr>不要です。</span><span class="s">必要になったときに、<wbr>プランを<wbr>選べます。</span></p>
+        </div>
+        <ul class="pricing__list">
+          <li class="pricing__card pricing__card--featured">
+            <h3 class="pricing__name">Free</h3>
+            <p class="pricing__price"><span class="pricing__amount">$0</span></p>
+            <p class="pricing__desc">まず試したい方に</p>
+            <ul class="pricing__features">
+              <li>1日5メッセージ</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--block">Figmaで無料で試す</button>
+          </li>
+          <li class="pricing__card">
+            <h3 class="pricing__name">Pro</h3>
+            <p class="pricing__price"><span class="pricing__amount">$20</span><span class="pricing__unit">/月</span></p>
+            <p class="pricing__desc">仕事で本格的に使う方に</p>
+            <ul class="pricing__features">
+              <li>100クレジット/月〜</li>
+              <li>データ学習オプトアウト</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--block">Proを選択</button>
+          </li>
+          <li class="pricing__card">
+            <h3 class="pricing__name">Team</h3>
+            <p class="pricing__price"><span class="pricing__amount">$30</span><span class="pricing__unit">/人・月</span></p>
+            <p class="pricing__desc">チームで使う方に</p>
+            <ul class="pricing__features">
+              <li>複数人利用</li>
+              <li>クレジット数を調整可能</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--block">Teamを選択</button>
+          </li>
+          <li class="pricing__card">
+            <h3 class="pricing__name">Enterprise</h3>
+            <p class="pricing__price"><span class="pricing__amount pricing__amount--text">お問い合わせ</span></p>
+            <p class="pricing__desc">法人で導入したい方に</p>
+            <ul class="pricing__features">
+              <li><span class="nw">ご希望に合わせて</span><span class="nw">ご提案します</span></li>
+            </ul>
+            <button type="button" class="btn btn--secondary btn--block">お問い合わせ</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section section--tint section--bordered features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="features-title"><span class="nw">初稿から仕上げまで、</span><span class="nw">Figmaの中で。</span></h2>
+        </div>
+
+        <!-- PC: tabs -->
+        <div class="features__tabs" data-tabs>
+          <div class="features__tablist" role="tablist" aria-label="機能一覧" aria-orientation="vertical">
+            <button type="button" class="features__tab is-active" role="tab" id="feature-tab-1" aria-selected="true" aria-controls="feature-panel-1">
+              <span class="features__tab-head">
+                <span class="features__tab-title"><span class="nw">白紙から</span><span class="nw">悩まない。</span><span class="nw">話せば、</span><span class="nw">初稿ができる。</span></span>
+                <span class="features__tab-icon" aria-hidden="true"></span>
+              </span>
+              <span class="features__tab-text"><span class="s">つくりたい<wbr>ものを<wbr>話しかけるだけ。</span><span class="s">イメージが<wbr>曖昧なままでも、<wbr>初稿づくりを<wbr>始められます。</span></span>
+            </button>
+            <button type="button" class="features__tab" role="tab" id="feature-tab-2" aria-selected="false" aria-controls="feature-panel-2" tabindex="-1">
+              <span class="features__tab-head">
+                <span class="features__tab-title"><span class="nw">いつもの</span><span class="nw">デザインに、</span><span class="nw">自然となじむ。</span></span>
+                <span class="features__tab-icon" aria-hidden="true"></span>
+              </span>
+              <span class="features__tab-text"><span class="s">参考にしたい<wbr>レイヤーを<wbr>選ぶと、<wbr>AIがスタイルを理解。</span><span class="s">統一感のある<wbr>新しい<wbr>要素を<wbr>つくります。</span></span>
+            </button>
+            <button type="button" class="features__tab" role="tab" id="feature-tab-3" aria-selected="false" aria-controls="feature-panel-3" tabindex="-1">
+              <span class="features__tab-head">
+                <span class="features__tab-title"><span class="nw">気になる</span><span class="nw">ところは、</span><span class="nw">その場で直せる。</span></span>
+                <span class="features__tab-icon" aria-hidden="true"></span>
+              </span>
+              <span class="features__tab-text"><span class="s">生成されるのは、<wbr>画像ではなく<wbr>Figmaのレイヤー。</span><span class="s">文字も色も余白も、<wbr>すぐに調整できます。</span></span>
+            </button>
+            <button type="button" class="features__tab" role="tab" id="feature-tab-4" aria-selected="false" aria-controls="feature-panel-4" tabindex="-1">
+              <span class="features__tab-head">
+                <span class="features__tab-title"><span class="nw">アイコン探しに、</span><span class="nw">手を止めない。</span></span>
+                <span class="features__tab-icon" aria-hidden="true"></span>
+              </span>
+              <span class="features__tab-text">数百種類の<wbr>高品質<wbr>アイコンから、<wbr>デザインに<wbr>合うものを<wbr>AIが選んで配置します。</span>
+            </button>
+          </div>
+          <div class="features__panels">
+            <div class="features__panel is-active" role="tabpanel" id="feature-panel-1" aria-labelledby="feature-tab-1">
+              <div class="image-frame features__frame"><img src="assets/images/feature-01.png" alt="チャットから初稿を生成するイメージ" width="1024" height="768" loading="lazy"></div>
+            </div>
+            <div class="features__panel" role="tabpanel" id="feature-panel-2" aria-labelledby="feature-tab-2" hidden>
+              <div class="image-frame features__frame"><img src="assets/images/feature-02.png" alt="既存デザインとスタイルを統一するイメージ" width="1024" height="768" loading="lazy"></div>
+            </div>
+            <div class="features__panel" role="tabpanel" id="feature-panel-3" aria-labelledby="feature-tab-3" hidden>
+              <div class="image-frame features__frame"><img src="assets/images/feature-03.png" alt="生成されたレイヤーを直接編集するイメージ" width="1024" height="768" loading="lazy"></div>
+            </div>
+            <div class="features__panel" role="tabpanel" id="feature-panel-4" aria-labelledby="feature-tab-4" hidden>
+              <div class="image-frame features__frame"><img src="assets/images/feature-04.png" alt="アイコンを自動で配置するイメージ" width="1024" height="768" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SP / Tablet: list -->
+        <div class="features__list">
+          <article class="features__article">
+            <h3 class="features__article-title"><span class="nw">白紙から</span><span class="nw">悩まない。</span><span class="nw">話せば、</span><span class="nw">初稿ができる。</span></h3>
+            <div class="image-frame features__article-frame"><img src="assets/images/feature-01.png" alt="チャットから初稿を生成するイメージ" width="1024" height="768" loading="lazy"></div>
+            <p class="features__article-text"><span class="s">つくりたい<wbr>ものを<wbr>話しかけるだけ。</span><span class="s">イメージが<wbr>曖昧なままでも、<wbr>初稿づくりを<wbr>始められます。</span></p>
+          </article>
+          <article class="features__article">
+            <h3 class="features__article-title"><span class="nw">いつもの</span><span class="nw">デザインに、</span><span class="nw">自然となじむ。</span></h3>
+            <div class="image-frame features__article-frame"><img src="assets/images/feature-02.png" alt="既存デザインとスタイルを統一するイメージ" width="1024" height="768" loading="lazy"></div>
+            <p class="features__article-text"><span class="s">参考にしたい<wbr>レイヤーを<wbr>選ぶと、<wbr>AIがスタイルを理解。</span><span class="s">統一感のある<wbr>新しい<wbr>要素を<wbr>つくります。</span></p>
+          </article>
+          <article class="features__article">
+            <h3 class="features__article-title"><span class="nw">気になる</span><span class="nw">ところは、</span><span class="nw">その場で直せる。</span></h3>
+            <div class="image-frame features__article-frame"><img src="assets/images/feature-03.png" alt="生成されたレイヤーを直接編集するイメージ" width="1024" height="768" loading="lazy"></div>
+            <p class="features__article-text"><span class="s">生成されるのは、<wbr>画像ではなく<wbr>Figmaのレイヤー。</span><span class="s">文字も色も余白も、<wbr>すぐに調整できます。</span></p>
+          </article>
+          <article class="features__article">
+            <h3 class="features__article-title"><span class="nw">アイコン探しに、</span><span class="nw">手を止めない。</span></h3>
+            <div class="image-frame features__article-frame"><img src="assets/images/feature-04.png" alt="アイコンを自動で配置するイメージ" width="1024" height="768" loading="lazy"></div>
+            <p class="features__article-text">数百種類の<wbr>高品質<wbr>アイコンから、<wbr>デザインに<wbr>合うものを<wbr>AIが選んで配置します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Get started ===== -->
+    <section class="section section--bordered getstarted" aria-labelledby="getstarted-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="getstarted-title">使い始めは、3ステップ。</h2>
+        </div>
+        <ol class="steps">
+          <li class="steps__item">
+            <div class="image-frame steps__frame"><img src="assets/images/step-01.png" alt="FigmaにLayermateのプラグインを導入するイメージ" width="1448" height="1086" loading="lazy"></div>
+            <div class="steps__body">
+              <span class="steps__num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="steps__title">追加する</h3>
+                <p class="steps__text">Figmaに<wbr>Layermateの<wbr>プラグインを<wbr>追加します。</p>
+              </div>
+            </div>
+          </li>
+          <li class="steps__item">
+            <div class="image-frame steps__frame"><img src="assets/images/step-02.png" alt="チャットで指示を伝えるイメージ" width="1448" height="1086" loading="lazy"></div>
+            <div class="steps__body">
+              <span class="steps__num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="steps__title">話しかける</h3>
+                <p class="steps__text">つくりたい<wbr>画面を<wbr>チャットで<wbr>伝えます。</p>
+              </div>
+            </div>
+          </li>
+          <li class="steps__item">
+            <div class="image-frame steps__frame"><img src="assets/images/step-03.png" alt="デザインを調整して完成させるイメージ" width="1448" height="1086" loading="lazy"></div>
+            <div class="steps__body">
+              <span class="steps__num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="steps__title">仕上げる</h3>
+                <p class="steps__text">生成された<wbr>レイヤーを、<wbr>自由に編集します。</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <div class="templates">
+          <h3 class="templates__title">テンプレート</h3>
+          <p class="templates__lead"><span class="nw">何を伝えるか迷ったら、</span><span class="nw">テンプレートから始められます。</span></p>
+          <div class="templates__carousel" data-carousel>
+            <ul class="templates__list" data-carousel-track>
+              <li class="template-card">
+                <div class="template-card__preview">
+                  <p class="template-card__head"><img src="assets/icons/cup.svg" alt="" width="16" height="16">カフェLP</p>
+                  <div class="template-card__image"><img src="assets/images/template-cafe.png" alt="カフェLPのテンプレート" width="576" height="276" loading="lazy"></div>
+                </div>
+              </li>
+              <li class="template-card">
+                <div class="template-card__preview">
+                  <p class="template-card__head"><img src="assets/icons/mail.svg" alt="" width="16" height="16">お問い合わせフォーム</p>
+                  <div class="template-card__image"><img src="assets/images/template-contact-form.png" alt="お問い合わせフォームのテンプレート" width="526" height="276" loading="lazy"></div>
+                </div>
+              </li>
+              <li class="template-card">
+                <div class="template-card__preview">
+                  <p class="template-card__head"><img src="assets/icons/users.svg" alt="" width="16" height="16">従業員管理画面</p>
+                  <div class="template-card__image"><img src="assets/images/template-hr.png" alt="従業員管理画面のテンプレート" width="846" height="276" loading="lazy"></div>
+                </div>
+              </li>
+              <li class="template-card">
+                <div class="template-card__preview">
+                  <p class="template-card__head"><img src="assets/icons/list-check.svg" alt="" width="16" height="16">タスク管理アプリ</p>
+                  <div class="template-card__image"><img src="assets/images/template-task.png" alt="タスク管理アプリのテンプレート" width="524" height="276" loading="lazy"></div>
+                </div>
+              </li>
+            </ul>
+            <div class="templates__dots" role="group" aria-label="表示するテンプレートを選択">
+              <button type="button" class="templates__dot is-active" aria-label="1枚目へ" aria-current="true" data-carousel-dot="0"></button>
+              <button type="button" class="templates__dot" aria-label="2枚目へ" data-carousel-dot="1"></button>
+              <button type="button" class="templates__dot" aria-label="3枚目へ" data-carousel-dot="2"></button>
+              <button type="button" class="templates__dot" aria-label="4枚目へ" data-carousel-dot="3"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-actions getstarted__actions">
+          <button type="button" class="btn btn--primary">Figmaで無料で試す</button>
+          <button type="button" class="btn btn--secondary">テンプレートを見る</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section section--tint testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="testimonials-title"><span class="nw">使った人から、</span><span class="nw">うれしい声。</span></h2>
+        </div>
+        <ul class="testimonials__list">
+          <li class="card review">
+            <div>
+              <h3 class="card-title review__title"><span class="nw">1回目から、</span><span class="nw">品質が高い。</span></h3>
+              <p class="review__text">触ってみたけど<wbr>1発目の<wbr>アウトプットの<wbr>品質高いし、<wbr>Figma上の<wbr>レイヤー選択して<wbr>コンテキスト維持して<wbr>修正できるの<wbr>良い！</p>
+            </div>
+            <div class="review__author">
+              <img class="review__avatar" src="assets/images/avatar-01.png" alt="" width="40" height="40" loading="lazy">
+              <p class="review__name">@hyodo0407</p>
+              <img class="review__x" src="assets/icons/x-logo.svg" alt="X（旧Twitter）の投稿" width="14" height="13">
+            </div>
+          </li>
+          <li class="card review">
+            <div>
+              <h3 class="card-title review__title"><span class="nw">指示をしっかり</span><span class="nw">聞いてくれる。</span></h3>
+              <p class="review__text"><span class="s">#layermate を<wbr>使ってみました。</span><span class="s">WindsurfのFigma版って<wbr>感じで<wbr>良い！</span><span class="s">しっかり<wbr>指示を<wbr>聞いてくれる<wbr>感覚あるし、<wbr>全体的な<wbr>カラーイメージ<wbr>変えてとかも<wbr>対応してくれて<wbr>素晴らしい。</span></p>
+            </div>
+            <div class="review__author">
+              <img class="review__avatar" src="assets/images/avatar-02.png" alt="" width="40" height="40" loading="lazy">
+              <p class="review__name">@lucky_rand0</p>
+              <img class="review__x" src="assets/icons/x-logo.svg" alt="X（旧Twitter）の投稿" width="14" height="13">
+            </div>
+          </li>
+          <li class="card review">
+            <div>
+              <h3 class="card-title review__title"><span class="nw">生成後の</span><span class="nw">微修正もできる。</span></h3>
+              <p class="review__text">UIデザイン界の<wbr>Cursorとも<wbr>いえる<wbr>「Layermate」<br>これは<wbr>まさに<wbr>求めていた<wbr>ものでした！<br>「Layermate」は<wbr>Figmaの<wbr>プラグインで<wbr>要は<wbr>チャットで<wbr>やり取りするだけで<wbr>UIデザインが<wbr>出来上がる<br><span class="s">→ Figmaなので<wbr>当然、<wbr>微修正が<wbr>可能。</span><span class="s">サクサクUIを<wbr>自動で<wbr>生成してくれるの<wbr>見てるのも<wbr>楽しい。</span><br>（投稿の一部を抜粋）</p>
+            </div>
+            <div class="review__author">
+              <img class="review__avatar" src="assets/images/avatar-03.png" alt="" width="40" height="40" loading="lazy">
+              <p class="review__name">@masa_oka108</p>
+              <img class="review__x" src="assets/icons/x-logo.svg" alt="X（旧Twitter）の投稿" width="14" height="13">
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="faq-title">よくある質問</h2>
+        </div>
+        <div class="faq__list" data-accordion>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1">
+                <span class="faq__q-text">無料でどこまで使えますか？</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+              <div class="faq__a-inner"><p><span class="s">Freeプランでは、<wbr>1日5メッセージまで<wbr>使えます。</span><span class="s">クレジットカードの<wbr>登録は<wbr>不要です。</span></p></div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">
+                <span class="faq__q-text"><span class="nw">生成したデザインは</span><span class="nw">編集できますか？</span></span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+              <div class="faq__a-inner"><p>はい。<wbr>生成されたデザインは<wbr>編集可能な<wbr>Figmaレイヤーとして<wbr>出力されるため、<wbr>生成後も<wbr>Figma内で<wbr>自由に<wbr>調整できます。</p></div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">
+                <span class="faq__q-text"><span class="nw">入力した内容は</span><span class="nw">AIの学習に</span><span class="nw">使われますか？</span></span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+              <div class="faq__a-inner"><p><span class="s">入力データが<wbr>AIモデルの<wbr>改善に<wbr>利用される<wbr>場合があります。</span><span class="s"><span class="nw">Pro・Teamプランでは、</span><wbr>データ学習のオプトアウトが<wbr>可能です。</span><span class="s">詳細は<wbr>プライバシーポリシーを<wbr>ご確認ください。</span></p></div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">
+                <span class="faq__q-text">日本語で指示できますか？</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+              <div class="faq__a-inner"><p>はい。<wbr>日本語で<wbr>指示を<wbr>入力し、<wbr>UIデザインを<wbr>生成できます。</p></div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5">
+                <span class="faq__q-text">商用利用できますか？</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
+              <div class="faq__a-inner"><p><span class="s">はい。<wbr>生成したデザインは<wbr>商用利用できます。</span><span class="s">ただし、<wbr>第三者の<wbr>権利を<wbr>侵害しないよう、<wbr>利用前に内容を<wbr>ご確認ください。</span></p></div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <h3 class="faq__q">
+              <button type="button" class="faq__button" id="faq-q-6" aria-expanded="false" aria-controls="faq-a-6">
+                <span class="faq__q-text">解約はいつでもできますか？</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq__a" id="faq-a-6" role="region" aria-labelledby="faq-q-6">
+              <div class="faq__a-inner"><p><span class="s">はい。<wbr>マイページから<wbr>いつでも<wbr>解約できます。</span><span class="s">次回更新日の<wbr>前日までに<wbr>手続きすることで、<wbr>自動更新を<wbr>停止できます。</span></p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final CTA ===== -->
+    <section class="section section--bordered final-cta" aria-labelledby="final-cta-title">
+      <div class="final-cta__bg" aria-hidden="true">
+        <picture>
+          <source media="(min-width: 768px)" srcset="assets/images/hero-bg-pc.png">
+          <img src="assets/images/final-cta-bg-sp.png" alt="" width="750" height="511" loading="lazy">
+        </picture>
+      </div>
+      <div class="container final-cta__inner">
+        <div class="section-heading final-cta__heading">
+          <h2 class="section-title" id="final-cta-title"><span class="nw">次の初稿は、</span><span class="nw">Figmaの中で。</span></h2>
+          <p class="section-lead"><span class="nw">今すぐデザインの</span><span class="nw">つくり方を変えてみませんか？</span></p>
+        </div>
+        <button type="button" class="btn btn--primary">Figmaで無料で試す</button>
+        <p class="final-cta__note">無料・カード登録不要・1日5メッセージまで</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Layermate トップへ">
+          <span class="brand__mark" aria-hidden="true"><img src="assets/icons/logo-mark.svg" alt="" width="16" height="16"></span>
+          <span class="brand__name">Layermate</span>
+        </a>
+        <span class="footer__social"><img src="assets/icons/x-logo-footer.svg" alt="X" width="15" height="15"></span>
+      </div>
+      <nav class="footer__col" aria-labelledby="footer-product">
+        <h2 class="footer__heading" id="footer-product">プロダクト</h2>
+        <ul class="footer__list">
+          <li><span class="footer__link">Figmaプラグイン</span></li>
+          <li><a class="footer__link" href="#features">機能</a></li>
+          <li><a class="footer__link" href="#pricing">料金</a></li>
+          <li><span class="footer__link">サポート</span></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__heading">法的情報</h2>
+        <ul class="footer__list footer__list--plain">
+          <li>会社概要</li>
+          <li>利用規約</li>
+          <li>プライバシー</li>
+          <li>特定商取引法</li>
+        </ul>
+      </div>
+      <p class="footer__copy"><small>© Layermate</small></p>
+      <p class="footer__note"><small>※本ページは学習課題として制作したデモLPです。Layermateの公式サイトではありません。</small></p>
+    </div>
+  </footer>
+
+  <!-- ===== Back to top ===== -->
+  <button type="button" class="back-to-top" aria-label="ページの先頭へ戻る" data-back-to-top>
+    <img src="assets/icons/chevron-right-primary.svg" alt="" width="16" height="16">
+  </button>
+
+  <!-- ===== Video modal ===== -->
+  <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Layermate 30秒デモ動画" hidden>
+    <div class="video-modal__backdrop" data-video-close></div>
+    <div class="video-modal__dialog">
+      <button type="button" class="video-modal__close" aria-label="動画を閉じる" data-video-close>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M15 5L5 15M5 5l10 10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
+      </button>
+      <div class="video-modal__frame">
+        <video class="video-modal__video" controls muted playsinline preload="none" poster="assets/video/layermate-demo-poster.jpg" width="1920" height="1080">
+          <source src="assets/video/layermate-demo.mp4" type="video/mp4">
+          お使いのブラウザは動画の再生に対応していません。
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
